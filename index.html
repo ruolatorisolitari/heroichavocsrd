@@ -1,23 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
   <meta charset="UTF-8">
-  <title>Document</title>
-  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
-  <meta name="description" content="Description">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
-  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
-  <link rel="stylesheet" href="css/hh.css"
+  <title>L'SRD di Heroic Havoc si è spostato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://heroichavoc.ruolatorisolitari.it/srd/">
+  <script>
+    // I vecchi link Docsify (#/srd?id=combattimento) portano allo stesso
+    // capitolo nella pagina unica; tutto il resto all'inizio dell'SRD.
+    var base = "https://heroichavoc.ruolatorisolitari.it/srd/";
+    var id = /[?&]id=([^&]+)/.exec(location.hash);
+    location.replace(id ? base + "completo.html#" + id[1] : base);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://heroichavoc.ruolatorisolitari.it/srd/"></noscript>
 </head>
 <body>
-  <div id="app"></div>
-  <script>
-    window.$docsify = {
-      name: '',
-      repo: ''
-    }
-  </script>
-  <!-- Docsify v4 -->
-  <script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+  <p>L'SRD di Heroic Havoc si trova ora su <a href="https://heroichavoc.ruolatorisolitari.it/srd/">heroichavoc.ruolatorisolitari.it/srd</a>.</p>
 </body>
 </html>

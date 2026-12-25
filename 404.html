@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>L'SRD di Heroic Havoc si è spostato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://heroichavoc.ruolatorisolitari.it/srd/">
+  <script>
+    // I vecchi link Docsify (#/srd?id=combattimento) portano allo stesso
+    // capitolo nella pagina unica; tutto il resto all'inizio dell'SRD.
+    var base = "https://heroichavoc.ruolatorisolitari.it/srd/";
+    var id = /[?&]id=([^&]+)/.exec(location.hash);
+    location.replace(id ? base + "completo.html#" + id[1] : base);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://heroichavoc.ruolatorisolitari.it/srd/"></noscript>
+</head>
+<body>
+  <p>L'SRD di Heroic Havoc si trova ora su <a href="https://heroichavoc.ruolatorisolitari.it/srd/">heroichavoc.ruolatorisolitari.it/srd</a>.</p>
+</body>
+</html>
